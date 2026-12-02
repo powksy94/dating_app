@@ -1,5 +1,6 @@
 import 'package:flutter/services.dart' show PlatformException;
 import 'package:purchases_flutter/purchases_flutter.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class RevenueCatService {
   // ─── RevenueCat Android key ───────────────────────────────────────────────
@@ -62,6 +63,24 @@ class RevenueCatService {
       return await Purchases.restorePurchases();
     } catch (_) {
       return null;
+    }
+  }
+
+  /// Opens the store page where the user manages their subscription.
+  /// An app cannot cancel a Google Play subscription by itself, so cancelling
+  /// happens there; RevenueCat then sends CANCELLATION and, at the end of the
+  /// paid period, EXPIRATION to the backend webhook.
+  /// Returns false if no page could be opened.
+  static Future<bool> openSubscriptionManagement() async {
+    String? url;
+    try {
+      url = (await Purchases.getCustomerInfo()).managementURL;
+    } catch (_) {}
+    url ??= 'https://play.google.com/store/account/subscriptions?package=com.nocturne.app';
+    try {
+      return await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+    } catch (_) {
+      return false;
     }
   }
 

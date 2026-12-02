@@ -13,7 +13,6 @@ class SubscriptionActionButton extends StatefulWidget {
   final String activePlan;
   final SubscriptionPeriod activePeriod;
   final void Function(String plan, SubscriptionPeriod period) onSubscribed;
-  final VoidCallback onCancelled;
 
   /// False while the store price of the selected plan is not known yet: buying
   /// is disabled so nobody subscribes without seeing the real price.
@@ -26,7 +25,6 @@ class SubscriptionActionButton extends StatefulWidget {
     required this.activePlan,
     required this.activePeriod,
     required this.onSubscribed,
-    required this.onCancelled,
     this.priceReady = true,
   });
 
@@ -97,21 +95,17 @@ class _SubscriptionActionButtonState extends State<SubscriptionActionButton> {
     );
   }
 
+  // Cancelling happens in Google Play, not here: the plan shown stays active
+  // until the paid period ends, when the EXPIRATION webhook moves the account
+  // back to the free plan.
   Future<void> _cancel() async {
-    final l = AppLocalizations.of(context)!;
     final ok = await SubscriptionDialogs.confirmCancel(context);
     if (!ok || !mounted) return;
 
-    setState(() => _loading = true);
-    final success = await SubscriptionService.cancel();
-    if (!mounted) return;
-    setState(() => _loading = false);
-
-    if (success) widget.onCancelled();
-    _showSnack(
-      success ? l.subscriptionSnackCancelled : l.subscriptionSnackError,
-      success ? const Color(0xFF3D2A4A) : const Color(0xFF7F1D1D),
-    );
+    final opened = await RevenueCatService.openSubscriptionManagement();
+    if (!opened && mounted) {
+      _showSnack(AppLocalizations.of(context)!.subscriptionSnackError, const Color(0xFF7F1D1D));
+    }
   }
 
   void _showSnack(String msg, Color color) {

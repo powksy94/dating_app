@@ -93,15 +93,6 @@ class _SubscriptionPageState extends State<SubscriptionPage> with ReloadOnReconn
     });
   }
 
-  void _onCancelled() {
-    setState(() {
-      _activePlan = 'ombre';
-      _current    = 0;
-    });
-    _controller.animateToPage(0,
-        duration: const Duration(milliseconds: 400), curve: Curves.easeInOut);
-  }
-
   // Offline, no plan is offered and nothing can be bought: the store needs a
   // connection. The page comes back by itself once the device is online again.
   @override
@@ -206,7 +197,6 @@ class _SubscriptionPageState extends State<SubscriptionPage> with ReloadOnReconn
             activePlan:   _activePlan,
             activePeriod: _activePeriod,
             onSubscribed: _onSubscribed,
-            onCancelled:  _onCancelled,
             priceReady:   storePriceFor(_offerings?.getOffering(currentPlan.id), _period) != null,
           ),
           RestorePurchasesButton(onRestored: _onSubscribed),

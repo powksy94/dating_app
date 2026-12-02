@@ -50,21 +50,6 @@ class SubscriptionService {
         return false;
     }
 
-    static Future<bool> cancel() async {
-        try {
-            final headers = await ApiService.authHeaders();
-            final res = await http.post(
-                Uri.parse('${ApiService.baseUrl}/subscription/cancel'),
-                headers: headers,
-            );
-            if (res.statusCode == 200) {
-                await _saveLocally('ombre', 'month');
-                return true;
-            }
-        } catch (_) {}
-        return false;
-    }
-
     static Future<String> getCachedPlan() async {
         final prefs = await SharedPreferences.getInstance();
         return prefs.getString('sub_plan') ?? 'ombre';
