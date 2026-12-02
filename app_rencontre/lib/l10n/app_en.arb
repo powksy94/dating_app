@@ -171,7 +171,6 @@
         "placeholders": { "planName": { "type": "String" } }
     },
     "subscriptionSnackError": "Error, try again.",
-    "subscriptionSnackCancelled": "Subscription cancelled.",
     "subscriptionCancelSubscription": "Cancel subscription",
     "subscriptionCancelAnytimeNote": "Cancel anytime",
 
@@ -181,7 +180,7 @@
     },
     "subscriptionBtnDialogCancel": "Cancel",
     "subscriptionBtnDialogConfirm": "Confirm",
-    "subscriptionDialogCancelBody": "You'll lose access to premium features.",
+    "subscriptionDialogCancelBody": "You keep premium access until the end of the paid period. Cancelling is done in Google Play, which will open now.",
     "subscriptionBtnKeep": "Keep",
     "subscriptionBtnConfirmCancel": "Cancel",
 

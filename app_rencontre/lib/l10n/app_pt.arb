@@ -134,7 +134,6 @@
     "subscriptionBtnChoosePlan": "Escolher {planName}",
     "subscriptionSnackSubscribed": "✓ Subscrição {planName} ativada!",
     "subscriptionSnackError": "Erro, tenta novamente.",
-    "subscriptionSnackCancelled": "Subscrição cancelada.",
     "subscriptionCancelSubscription": "Cancelar a subscrição",
     "subscriptionCancelAnytimeNote": "Podes cancelar em qualquer momento",
     "subscriptionRestoreCta": "Restaurar as minhas compras",
@@ -144,7 +143,7 @@
     "subscriptionDialogSubscribeTitle": "Subscrever {planName}",
     "subscriptionBtnDialogCancel": "Cancelar",
     "subscriptionBtnDialogConfirm": "Confirmar",
-    "subscriptionDialogCancelBody": "Vais perder o acesso às funcionalidades premium.",
+    "subscriptionDialogCancelBody": "Manténs o acesso premium até ao fim do período pago. O cancelamento é feito no Google Play, que vai abrir agora.",
     "subscriptionBtnKeep": "Manter",
     "subscriptionBtnConfirmCancel": "Cancelar",
 
