@@ -461,9 +461,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get subscriptionSnackError => 'Erreur, réessaie.';
 
   @override
-  String get subscriptionSnackCancelled => 'Abonnement résilié.';
-
-  @override
   String get subscriptionCancelSubscription => 'Résilier l\'abonnement';
 
   @override
@@ -483,7 +480,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get subscriptionDialogCancelBody =>
-      'Tu perdras accès aux fonctionnalités premium.';
+      'Tu gardes l\'accès premium jusqu\'à la fin de la période payée. La résiliation se fait dans Google Play, qui va s\'ouvrir.';
 
   @override
   String get subscriptionBtnKeep => 'Garder';

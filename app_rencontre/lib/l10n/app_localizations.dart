@@ -879,12 +879,6 @@ abstract class AppLocalizations {
   /// **'Error, try again.'**
   String get subscriptionSnackError;
 
-  /// No description provided for @subscriptionSnackCancelled.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription cancelled.'**
-  String get subscriptionSnackCancelled;
-
   /// No description provided for @subscriptionCancelSubscription.
   ///
   /// In en, this message translates to:
@@ -918,7 +912,7 @@ abstract class AppLocalizations {
   /// No description provided for @subscriptionDialogCancelBody.
   ///
   /// In en, this message translates to:
-  /// **'You\'ll lose access to premium features.'**
+  /// **'You keep premium access until the end of the paid period. Cancelling is done in Google Play, which will open now.'**
   String get subscriptionDialogCancelBody;
 
   /// No description provided for @subscriptionBtnKeep.

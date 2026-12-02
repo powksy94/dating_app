@@ -465,9 +465,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get subscriptionSnackError => 'Fehler, versuch\'s noch einmal.';
 
   @override
-  String get subscriptionSnackCancelled => 'Abo gekündigt.';
-
-  @override
   String get subscriptionCancelSubscription => 'Abo kündigen';
 
   @override
@@ -486,7 +483,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get subscriptionDialogCancelBody =>
-      'Du verlierst den Zugang zu den Premium-Funktionen.';
+      'Du behältst den Premium-Zugang bis zum Ende des bezahlten Zeitraums. Die Kündigung erfolgt in Google Play, das sich jetzt öffnet.';
 
   @override
   String get subscriptionBtnKeep => 'Behalten';

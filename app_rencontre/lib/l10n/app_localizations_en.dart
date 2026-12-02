@@ -458,9 +458,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get subscriptionSnackError => 'Error, try again.';
 
   @override
-  String get subscriptionSnackCancelled => 'Subscription cancelled.';
-
-  @override
   String get subscriptionCancelSubscription => 'Cancel subscription';
 
   @override
@@ -479,7 +476,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get subscriptionDialogCancelBody =>
-      'You\'ll lose access to premium features.';
+      'You keep premium access until the end of the paid period. Cancelling is done in Google Play, which will open now.';
 
   @override
   String get subscriptionBtnKeep => 'Keep';

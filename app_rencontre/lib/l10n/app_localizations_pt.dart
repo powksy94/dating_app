@@ -460,9 +460,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get subscriptionSnackError => 'Erro, tenta novamente.';
 
   @override
-  String get subscriptionSnackCancelled => 'Subscrição cancelada.';
-
-  @override
   String get subscriptionCancelSubscription => 'Cancelar a subscrição';
 
   @override
@@ -482,7 +479,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get subscriptionDialogCancelBody =>
-      'Vais perder o acesso às funcionalidades premium.';
+      'Manténs o acesso premium até ao fim do período pago. O cancelamento é feito no Google Play, que vai abrir agora.';
 
   @override
   String get subscriptionBtnKeep => 'Manter';
@@ -2432,9 +2429,6 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String get subscriptionSnackError => 'Erro, tente novamente.';
 
   @override
-  String get subscriptionSnackCancelled => 'Assinatura cancelada.';
-
-  @override
   String get subscriptionCancelSubscription => 'Cancelar a assinatura';
 
   @override
@@ -2454,7 +2448,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get subscriptionDialogCancelBody =>
-      'Você perderá o acesso aos recursos premium.';
+      'Você mantém o acesso premium até o fim do período pago. O cancelamento é feito no Google Play, que será aberto agora.';
 
   @override
   String get subscriptionBtnKeep => 'Manter';
